@@ -3,7 +3,7 @@
 #
 # Usage: bash scripts/pipeline/worktree-create.sh <type> <slug>
 #
-# Creates a git worktree for a new feature/fix branch, installs npm deps,
+# Creates a git worktree for a new feature/fix branch, installs pnpm deps,
 # and prints the absolute worktree path as "Worktree: <path>".
 #
 # Works when called from any worktree (develop/, feat_*/, ci_*/) because
@@ -28,7 +28,7 @@ WT_PATH="${REPO_PARENT}/${WT_NAME}"
 echo "==> Creating worktree '${WT_NAME}' on branch '${BRANCH}'..."
 git -C "$BARE_REPO" worktree add "$WT_PATH" -b "$BRANCH" origin/develop
 
-echo "==> Installing npm dependencies in ${WT_PATH}..."
-(cd "$WT_PATH" && npm install --silent)
+echo "==> Installing pnpm dependencies in ${WT_PATH}..."
+(cd "$WT_PATH" && pnpm install --silent)
 
 echo "Worktree: ${WT_PATH}"

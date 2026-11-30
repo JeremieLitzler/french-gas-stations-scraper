@@ -2,7 +2,7 @@
 
 ## Commands Run
 
-- `npm run lint` output
+- `pnpm run lint` output
 
 <if any error, list them in fenced code section>
 
@@ -14,7 +14,7 @@
 None of the changed files (see [technical specs](technical-specifications.md)) produced lint errors.
 <end-if>
 
-### `npm run type-check` output
+### `pnpm run type-check` output
 
 <if any error, list them in fenced code section>
 

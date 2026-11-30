@@ -1,7 +1,7 @@
 {
   "permissions": {
     "allow": [
-      "Bash(rtk npm run:*)",
+      "Bash(rtk pnpm run:*)",
       "Bash(rtk gh issue:*)",
       "Bash(rtk git:*)",
       "Bash(rtk gh pr:*)",
@@ -9,12 +9,12 @@
       "Bash(powershell:*)",
       "Bash(rtk git pull:*)",
       "Bash(rtk git checkout:*)",
-      "Bash(rtk npm run:*)",
+      "Bash(rtk pnpm run:*)",
       "Bash(rtk ls:*)",
       "Bash(rtk lint:*)",
-      "Bash(npm run:*)",
+      "Bash(pnpm run:*)",
       "Bash(rtk vitest:*)",
-      "Bash(npx vitest:*)",
+      "Bash(pnpm exec vitest:*)",
       "Bash(bash scripts/pipeline/*)",
       "Read(//e/Git/GitHub/french-gas-stations-scraper.git/fix_validate-fuel-default-v2/src/utils//**)",
       "Read(//e/Git/GitHub/french-gas-stations-scraper.git/fix_validate-fuel-default-v2/src/types//**)",

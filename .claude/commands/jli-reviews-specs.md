@@ -68,7 +68,7 @@ WT="<parent>/<repo-name>_<type>-<slug>"       # sibling of the bare repo; '/' in
 git -C "$BARE" fetch origin
 git -C "$BARE" worktree add "$WT" "<branch>" \
   || git -C "$BARE" worktree add "$WT" --track -b "<branch>" "origin/<branch>"
-(cd "$WT" && npm install --silent)
+(cd "$WT" && pnpm install --silent)
 echo "Worktree: $WT"
 ```
 

@@ -1,0 +1,3 @@
+allowBuilds:
+  # The postinstall only switches vue-demi to Vue 2; its published files already target Vue 3.
+  vue-demi: false

@@ -36,8 +36,8 @@ Read before starting:
 
 ## After Completion
 
-- [ ] Run tests and verify all pass: `npm run test`
-- [ ] Verify test coverage if applicable: `npm run test:coverage`
+- [ ] Run tests and verify all pass: `pnpm run test`
+- [ ] Verify test coverage if applicable: `pnpm run test:coverage`
 - [ ] Update `docs/prompts/workspace-context.md` (move task to Completed)
 - [ ] Create ADR if any architectural decision was made
 - [ ] Update relevant spec file if implementation revealed a gap or change
@@ -84,5 +84,5 @@ feature development begins.
 ## After Completion
 
 - [ ] Update `docs/prompts/workspace-context.md`
-- [ ] Run `npm install` to sync lockfile after dependency removals
+- [ ] Run `pnpm install` to sync lockfile after dependency removals
 ```
