@@ -19,13 +19,13 @@ folder and write this command's outputs into the **subfolder**; parse `[id]` fro
 ## What this command does
 
 Run Vitest in non-watch mode from the worktree using the exact commands below. Do NOT use
-`npm test`, `npm run test`, or `rtk vitest run` — this repo standardises on the JSON reporter
+`pnpm test`, `pnpm run test`, or `rtk vitest run` — this repo standardises on the JSON reporter
 piped through `jq` so failures and the summary are token-cheap and machine-readable.
 
 ### Step 1 — Failure details (structured JSON)
 
 ```bash
-npx vitest run --reporter=json 2>/dev/null | jq '{
+pnpm exec vitest run --reporter=json 2>/dev/null | jq '{
   failedTests: [
     .testResults[]
     | .name as $file
@@ -43,7 +43,7 @@ npx vitest run --reporter=json 2>/dev/null | jq '{
 ### Step 2 — Summary (human-readable)
 
 ```bash
-npx vitest run --reporter=json 2>/dev/null | jq -r '
+pnpm exec vitest run --reporter=json 2>/dev/null | jq -r '
   (.numTotalTestSuites) as $files |
   (.numPassedTestSuites) as $filesPassed |
   (.numFailedTestSuites) as $filesFailed |
@@ -68,7 +68,7 @@ Write `[task-folder]/test-results.md` using this template:
 
 ## Test Run
 
-Command: `npx vitest run --reporter=json` (Vitest vX.Y.Z) from the `[worktree name]` worktree.
+Command: `pnpm exec vitest run --reporter=json` (Vitest vX.Y.Z) from the `[worktree name]` worktree.
 
 ## Files Run
 

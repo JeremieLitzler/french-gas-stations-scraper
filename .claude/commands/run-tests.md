@@ -3,7 +3,7 @@ Run the full Vitest test suite using the exact commands below. Always `cd [workt
 ## Step 1 — Failure details (structured JSON)
 
 ```bash
-cd [worktree] && npx vitest run --reporter=json 2>/dev/null | jq '{
+cd [worktree] && pnpm exec vitest run --reporter=json 2>/dev/null | jq '{
   failedTests: [
     .testResults[]
     | .name as $file
@@ -21,7 +21,7 @@ cd [worktree] && npx vitest run --reporter=json 2>/dev/null | jq '{
 ## Step 2 — Summary (human-readable)
 
 ```bash
-cd [worktree] && npx vitest run --reporter=json 2>/dev/null | jq -r '
+cd [worktree] && pnpm exec vitest run --reporter=json 2>/dev/null | jq -r '
   (.numTotalTestSuites) as $files |
   (.numPassedTestSuites) as $filesPassed |
   (.numFailedTestSuites) as $filesFailed |
@@ -37,4 +37,4 @@ cd [worktree] && npx vitest run --reporter=json 2>/dev/null | jq -r '
 '
 ```
 
-Never use `npm test`, `npm run test`, `rtk vitest run`, or any other form.
+Never use `pnpm test`, `pnpm run test`, `rtk vitest run`, or any other form.

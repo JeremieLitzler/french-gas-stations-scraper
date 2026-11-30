@@ -27,11 +27,11 @@ Run exactly these two commands from the worktree (they are guaranteed to exist i
 `package.json`; do not inspect `package.json` first). Include their output in your findings:
 
 ```bash
-npm run lint       # eslint . --fix
-npm run type-check # vue-tsc --build (no rtk equivalent)
+pnpm run lint      # eslint . --fix
+pnpm run type-check # vue-tsc --build (no rtk equivalent)
 ```
 
-Do NOT run `npm run test` — that is `/jli-runs-tests`'s job.
+Do NOT run `pnpm run test` — that is `/jli-runs-tests`'s job.
 
 Before reviewing Vue/TypeScript issues, fetch these reference pages to ground the review:
 - `https://vuejs.org/guide/essentials/reactivity-fundamentals`

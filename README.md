@@ -55,7 +55,7 @@ Opening from the bare repo root means project instructions and skills are not lo
 
 ### Running Netlify functions locally
 
-`npm run dev:netlify` runs `netlify dev` wrapped in [Proton Pass CLI](https://proton.me/support/proton-pass-cli)
+`pnpm run dev:netlify` runs `netlify dev` wrapped in [Proton Pass CLI](https://proton.me/support/proton-pass-cli)
 (`pass-cli`), which injects secrets from your Proton Pass vault as environment variables
 for the duration of the command — no plaintext secrets on disk.
 
@@ -67,7 +67,7 @@ Requirements:
   Proton Pass references to resolve — at minimum `GITHUB_CLIENT_ID` and
   `GITHUB_CLIENT_SECRET` for the GitHub OAuth app used by `netlify/functions/`.
 
-With both in place, `npm run dev:netlify` starts `netlify dev` with those variables
+With both in place, `pnpm run dev:netlify` starts `netlify dev` with those variables
 available to the functions, equivalent to `netlify dev --functions netlify/functions`.
 
 You'll need to replace the `[vault-id]` and `[item-id]` placeholders in `.env.proton-pass`

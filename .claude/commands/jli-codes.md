@@ -87,7 +87,7 @@ Otherwise end the file with `status: ready` as the last line.
 ## Self-code review
 
 After writing the code, identify three potential bugs or performance bottlenecks and fix
-them. Do NOT run `npm run test`, `npm run lint`, or `npm run type-check` here — those belong
+them. Do NOT run `pnpm run test`, `pnpm run lint`, or `pnpm run type-check` here — those belong
 to `/jli-runs-tests` and `/jli-reviews-code`.
 
 ## RTK token optimization

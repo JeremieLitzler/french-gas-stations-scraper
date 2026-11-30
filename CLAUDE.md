@@ -160,42 +160,42 @@ Read when relevant:
 
 ```bash
 # Install dependencies
-npm install
+pnpm install
 
 # Start local dev server (Netlify Dev handles both frontend and functions)
-npx netlify dev
+netlify dev
 
 # Build for production
-npx netlify build
+netlify build
 
 # Run tests
-npm test
+pnpm test
 ```
 
 ### While developping
 
 ```bash
 # Development
-npm run dev          # Start Vite dev server (no Netlify Functions)
+pnpm run dev         # Start Vite dev server (no Netlify Functions)
 netlify dev          # Start dev server with Netlify Functions (required for article fetching)
 
 # Build
-npm run build        # Type-check + build (production)
-npm run build-only   # Vite build only (skips type-check)
-npm run preview      # Preview production build locally
+pnpm run build       # Type-check + build (production)
+pnpm run build-only  # Vite build only (skips type-check)
+pnpm run preview     # Preview production build locally
 
 # Type checking & linting
-npm run type-check   # Run vue-tsc type checking
-npm run lint         # Run ESLint with auto-fix
-npm run format       # Run Prettier formatting
+pnpm run type-check  # Run vue-tsc type checking
+pnpm run lint        # Run ESLint with auto-fix
+pnpm run format      # Run Prettier formatting
 
 # Run tests
-npm run test             # Run all Vitest unit tests
-npm run test:ui          # Run tests with browser UI dashboard
-npm run test:coverage    # Generate coverage report
+pnpm run test            # Run all Vitest unit tests
+pnpm run test:ui         # Run tests with browser UI dashboard
+pnpm run test:coverage   # Generate coverage report
 ```
 
-Use `netlify dev` (not `npm run dev`) during development to enable the `/api/fetch-article` backend proxy — without it, article fetching will fail due to CORS.
+Use `netlify dev` (not `pnpm run dev`) during development to enable the `/api/fetch-article` backend proxy — without it, article fetching will fail due to CORS.
 
 ## Shell commands — use `rtk` wrappers
 
@@ -227,14 +227,14 @@ rtk gh run list         # workflow run status
 ```bash
 rtk tsc                 # TypeScript errors grouped by file
 rtk lint                # ESLint grouped by rule/file
-rtk err npm run build   # errors/warnings only
+rtk err pnpm run build  # errors/warnings only
 ```
 
-`npm run type-check` (vue-tsc) has no rtk equivalent — keep as-is.
+`pnpm run type-check` (vue-tsc) has no rtk equivalent — keep as-is.
 
 ### Running tests
 
-Always use the `/run-tests` skill — never `npm test`, `npm run test`, `rtk vitest run`, or any other form. The skill contains the exact `npx vitest run --reporter=json 2>/dev/null | jq ...` commands for both failure details and summary output.
+Always use the `/run-tests` skill — never `pnpm test`, `pnpm run test`, `rtk vitest run`, or any other form. The skill contains the exact `pnpm exec vitest run --reporter=json 2>/dev/null | jq ...` commands for both failure details and summary output.
 
 ### Files & search
 

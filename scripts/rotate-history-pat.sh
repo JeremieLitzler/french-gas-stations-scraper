@@ -22,7 +22,7 @@ fail() {
 
 # --- 0. Prerequisites -------------------------------------------------------
 for tool in netlify jq curl; do
-  command -v "$tool" >/dev/null 2>&1 || fail "$tool not found. Install it first (netlify: npm i -g netlify-cli)."
+  command -v "$tool" >/dev/null 2>&1 || fail "$tool not found. Install it first (netlify: pnpm add -g netlify-cli)."
 done
 # `netlify status` exits non-zero outside a linked folder even when logged in, so test the login with an API call.
 netlify api listAccountsForUser >/dev/null 2>&1 || fail 'Not logged in to Netlify. Run: netlify login'

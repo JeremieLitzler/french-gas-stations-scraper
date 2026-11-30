@@ -81,7 +81,7 @@ bash scripts/pipeline/worktree-create.sh <type> <slug>
 Use `<slug>` for Mode A, the parent `<slug>` for Mode B whole-feature, or `<sub-slug>` for
 the sub-issue variant. `worktree-create.sh` creates the worktree folder
 `<repo-name>_<type>-<slug>` (a sibling of the bare repo) on branch `<type>/<slug>` from
-`origin/develop`, installs npm deps, and prints `Worktree: <absolute-path>`. Capture that
+`origin/develop`, installs the pnpm deps, and prints `Worktree: <absolute-path>`. Capture that
 path as `[worktree]`.
 
 In **Mode B** and the **sub-issue variant**, because the spec was merged into develop, the new

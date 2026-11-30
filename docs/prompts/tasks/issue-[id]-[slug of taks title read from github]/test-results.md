@@ -2,7 +2,7 @@
 
 ## Test Run
 
-Command: `npm test` (Vitest v4.1.0) from the [`worktree name`] worktree.
+Command: `pnpm test` (Vitest v4.1.0) from the [`worktree name`] worktree.
 
 ## Files Run
 
