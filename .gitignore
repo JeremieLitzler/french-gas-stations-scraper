@@ -45,3 +45,5 @@ tests/fixtures/INTERMARCHE-AOSTE_files
 tests/fixtures/INTERMARCHE-APPRIEU_files
 
 .codegraph
+# Claude Code personal settings
+.claude/settings.local.json
